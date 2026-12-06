@@ -42,11 +42,11 @@ These thresholds are my own assumptions. Stock cover is units in stock divided b
 
 Fill these in from the queries in Section 4 of ot_portfolio_analytics.sql. Only use numbers you have checked.
 
-1. Cancelled orders make up [x] percent of all orders.
-2. [Top category] generates [x] percent of revenue, with a margin of [x] percent.
-3. The top 10 customers account for [x] percent of revenue.
-4. [x] products are flagged Low stock and [x] are Overstocked.
-5. Monthly revenue [rose or fell] between [month] and [month].
+1. Cancelled orders make up 15.2 percent of all orders.
+2. CPU generates 36.8 percent of revenue, with a margin of 18 percent.
+3. The top 10 customers account for 55.1 percent of revenue.
+4. 73 products are flagged Low stock and 75 are Overstocked.
+5. Monthly revenue Rose between March and october.
 
 ## Recommendations
 
