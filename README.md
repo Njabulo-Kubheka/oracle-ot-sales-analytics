@@ -2,8 +2,7 @@
 
 An Oracle SQL, PL/SQL and APEX analytics project on a computer hardware seller database, extended with my own analytics views, business logic and a Power BI dashboard.
 
-Live app: [add your public APEX link here]
-Demo video: [add your unlisted YouTube link here]
+Live app: [[add your public APEX link here]](https://oracleapex.com/ords/r/ot_portfolio/ot-sales-and-inventory-analytics/dashboard?session=106251317038635)
 
 ## Overview
 
